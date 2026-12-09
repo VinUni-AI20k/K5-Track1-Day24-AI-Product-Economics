@@ -22,6 +22,26 @@ Mọi người làm cùng tình huống **Trợ Lý Xanh**, một công ty bán 
 
 **Ghi nhận theo kỳ** là ghi vào tháng đã phục vụ hoặc đã phát sinh chi phí, kể cả khi chưa thu hay chưa trả tiền. Khách trả trước nhiều tháng không biến cả khoản thành doanh thu tháng đầu. Tiền góp vốn, tiền vay không phải doanh thu. Mua tài sản dùng lâu không phải chi phí của một tháng: nó vào báo cáo dần qua khấu hao.
 
+**Mỗi loại giao dịch đi vào ba báo cáo thế nào**
+
+| Loại giao dịch | Báo cáo kết quả | Bảng cân đối | Lưu chuyển tiền tệ |
+|---|---|---|---|
+| Bán, thu tiền ngay | Doanh thu của tháng bán | Tiền tăng | Đã nằm trong lợi nhuận |
+| Khách trả trước nhiều tháng | Mỗi tháng chỉ ghi phần đã phục vụ | Phần chưa phục vụ là doanh thu chưa thực hiện (một khoản nợ) | Kinh doanh: cộng phần nợ này tăng thêm |
+| Làm xong, khách trả sau | Doanh thu của tháng nghiệm thu | Phải thu khách hàng (tài sản) | Kinh doanh: trừ phần phải thu tăng thêm |
+| Dùng dịch vụ, trả tháng sau | Chi phí của tháng dùng | Phải trả nhà cung cấp (nợ) | Kinh doanh: cộng phần phải trả tăng thêm |
+| Mua tài sản dùng lâu | Chỉ khấu hao từng tháng | Nguyên giá, trừ hao mòn luỹ kế (số âm) | Đầu tư: tiền ra (số âm) |
+| Góp vốn | Không vào | Vốn góp | Tài chính: tiền vào |
+| Vay ngân hàng | Chỉ lãi vay | Khoản vay (nợ) | Tài chính: tiền vào |
+
+**Mẹo.** Mỗi giao dịch chạm ít nhất hai chỗ: tiền và một khoản khác. Ghi đủ cả hai thì bảng cân đối tự cân.
+
+**Lỗi hay gặp.**
+- Ghi cả khoản khách trả trước vào doanh thu của tháng nhận tiền.
+- Bỏ doanh thu của việc đã nghiệm thu chỉ vì chưa thu tiền.
+- Ghi tiền mua máy chủ thành chi phí của tháng mua.
+- Ghi sai dấu ở dòng 58–61 của lưu chuyển tiền tệ.
+
 ## Bài 1 · Báo cáo kết quả kinh doanh
 
 1. Đọc 11 giao dịch ở **dòng 7–17**, cả ghi chú cột F. Với mỗi giao dịch, xác định tháng phát sinh và tháng thu, chi tiền.

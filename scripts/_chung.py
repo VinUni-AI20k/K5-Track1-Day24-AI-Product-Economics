@@ -20,7 +20,7 @@ PY = "py" if os.name == "nt" else "python3"
 _M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 _R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
 
-# Tên sheet theo tiền tố, để học viên đổi tên nhẹ (bỏ dấu, thêm khoảng trắng) vẫn tìm được.
+# Tên sheet chuẩn. Đổi tên nhẹ vẫn tìm được: bỏ dấu, "7 Quyết định", "1. Chi phí mỗi việc".
 SHEET = {
     "0": "0_Đầu vào",
     "A": "A_Tài chính căn bản",
@@ -109,7 +109,11 @@ class SoLam:
             rels = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
             dich = {r.get("Id"): r.get("Target") for r in rels}
             self.sheets = {}
-            for s in wb.find(f"{_M}sheets"):
+            ds_sheet = wb.find(f"{_M}sheets")
+            if ds_sheet is None:
+                raise LoiFile(f"{self._ten()} lưu dạng Strict Open XML hoặc dạng lạ. Mở file rồi Save As "
+                              "'Excel Workbook (.xlsx)' thường, không chọn Strict.")
+            for s in ds_sheet:
                 dich_den = dich.get(s.get(_R), "")
                 dich_den = dich_den.lstrip("/")
                 if not dich_den.startswith("xl/"):
@@ -142,9 +146,11 @@ class SoLam:
         for t in self.sheets:
             if khong_dau(t) == muc:
                 return t
-        # Chấp nhận tên bắt đầu bằng mã sheet, ví dụ "1_Chi phi"
+        # Chấp nhận tên bắt đầu bằng mã sheet rồi "_", ".", "-" hoặc khoảng trắng, ví dụ "1. Chi phi"
+        phan_sau = muc.split("_", 1)[1][:4]
         for t in self.sheets:
-            if khong_dau(t).split("_")[0] == ma.lower() and khong_dau(t)[:4] == muc[:4]:
+            m = re.match(r"\s*([0-9a])\s*[_.\-\s]\s*(.*)", khong_dau(t))
+            if m and m.group(1) == ma.lower() and m.group(2)[:4] == phan_sau:
                 return t
         return None
 
@@ -230,7 +236,7 @@ def doc_md(duong_dan):
         else:
             text = du_lieu.decode("utf-8-sig")
     except UnicodeDecodeError:
-        print(f"  ✗ {p.relative_to(GOC)} không lưu dạng UTF-8. Mở file, Save As với Encoding UTF-8 rồi chạy lại.")
+        print(f"  ✗ {p.name} không lưu dạng UTF-8. Mở file, Save As với Encoding UTF-8 rồi chạy lại.")
         sys.exit(1)
     return nfc(text)
 

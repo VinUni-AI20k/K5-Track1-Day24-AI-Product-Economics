@@ -62,7 +62,7 @@ def main():
     dong("", "So với lương", "Tiền AI/doanh thu")
     for r, ten in (("29", "Khách thường"), ("30", "Khách dùng nhiều, kết hợp"), ("31", "Dùng nhiều, nếu không giới hạn")):
         dong(ten, d(s2["C" + r], "%") if s2.so("C" + r) is not None else "—",
-             d(s2["E" + r], "x") if s2.so("E" + r) is not None else "—")
+             d(s2["E" + r], "%") if s2.so("E" + r) is not None else "—")
     dong("Biên gộp sau chia đối tác (B32)", (d(s2["B32"], "%") if s2.so("B32") is not None else "—")
          + (f" · {s2.chu('C32')}" if s2.chu("C32") else ""))
 

@@ -44,9 +44,9 @@ $env:PYTHONUTF8 = "1"
 py check_setup.py
 ```
 
-Không muốn dùng Python? Bạn vẫn làm được bài: mở file Excel, làm, lưu, rồi tải lên repo trên giao diện GitHub (**Add file → Upload files**, giữ đúng tên `CS9_Workshop.xlsx`). Khi đó bạn tự soát các ô "Đạt / Xem lại" trong file và 8 câu cuối [RUBRIC](RUBRIC.md#tự-soi-trước-khi-nộp).
+Không cài Git hay Python? Bạn vẫn làm được bài chỉ bằng trình duyệt: xem [lối chỉ dùng trình duyệt](SUBMISSION.md#lối-chỉ-dùng-trình-duyệt-không-cài-gì). Khi đó bạn tự soát các ô "Đạt / Xem lại" trong file và 8 câu cuối [RUBRIC](RUBRIC.md#tự-soi-trước-khi-nộp).
 
-2. Đọc [đề bài, cách dùng file và quy ước số](docs/01-overview.md). Dành 15–20 phút đọc phần **Lý thuyết kinh tế học AI** cuối bộ slide (phần "Tự đọc"); trên lớp không giảng lại.
+2. Đọc [đề bài, cách dùng file và quy ước số](docs/01-overview.md). Dành 15–20 phút đọc phần **Lý thuyết kinh tế học AI** trong bộ slide CS9: **slide 62–74** (phần "Tự đọc"), trên lớp không giảng lại. Bộ slide (PDF) lấy ở chỗ lớp phát tài liệu Ngày 24 trên LMS; chưa thấy thì hỏi TA trước buổi.
 3. Nhóm chốt dùng **sản phẩm của nhóm** hay **một trong [ba đề giả định](docs/02-ba-de-gia-dinh.md)**. Mở sẵn những gì đã có: mô hình hiệu quả đầu tư và tài liệu yêu cầu sản phẩm, bảng giám sát token, báo cáo đánh giá, bài định giá, bảng theo dõi chỉ số. Chưa có cũng được: file có lối "chưa có thì làm mới" ở từng trang.
 
 ## Lịch buổi học (240 phút)
@@ -114,7 +114,7 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
 - Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SốSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
 
 | Phần | Ở đâu |
 |---|---|

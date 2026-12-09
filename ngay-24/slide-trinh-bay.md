@@ -9,14 +9,16 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 2 · Bằng chứng
 
-Số của kịch bản cơ sở, trừ dòng ghi "xấu".
+Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ ở cột "Con số" để script đối chiếu được.
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
 | Chi phí mỗi việc | <!-- Điền --> | Sheet 1, B24 |
 | Biên lợi nhuận gộp | <!-- Điền --> | Sheet 4, C7 |
 | LTV ÷ CAC | <!-- Điền --> | Sheet 4, C11 |
+| LTV ÷ CAC, kịch bản xấu | <!-- Điền --> | Sheet 4, D11 |
 | Hoàn vốn CAC (tháng) | <!-- Điền --> | Sheet 4, C12 |
+| Hoàn vốn CAC (tháng), kịch bản xấu | <!-- Điền --> | Sheet 4, D12 |
 | NPV 24 tháng | <!-- Điền --> | Sheet 5, C44 |
 | NPV 24 tháng, kịch bản xấu | <!-- Điền --> | Sheet 5, D44 |
 | Tháng hết tiền, kịch bản xấu | <!-- Điền: số tháng, hoặc "không hết tiền" --> | Sheet 5, D47 |
