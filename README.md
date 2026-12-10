@@ -106,7 +106,7 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 | [`ngay-24/`](ngay-24/) | Bài làm: file Excel, 3 slide, AI log |
 | [`docs/`](docs/) | Hướng dẫn từng phần, ba đề giả định |
 | [`scripts/`](scripts/) | `tom_tat.py` in các số chính trong file Excel; `kiem_nop_bai.py` tự kiểm trước khi nộp |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [RULES.md](RULES.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng · quy định |
 
 ## 1. Thông tin người nộp
 
@@ -121,3 +121,7 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 | NV0, Phần A, NV1–4 | [`ngay-24/CS9_Workshop.xlsx`](ngay-24/CS9_Workshop.xlsx): sheet `0_Đầu vào` đến `7_Quyết định` |
 | NV5 · 3 slide | [`ngay-24/slide-trinh-bay.md`](ngay-24/slide-trinh-bay.md) |
 | AI log | [`ngay-24/AI_SUPPORT_LOG.md`](ngay-24/AI_SUPPORT_LOG.md) |
+
+## Góp ý bài lab (30 giây)
+
+Chia sẻ phần hướng dẫn còn khó hiểu qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform), chọn **Track 1**, rồi chọn **L3 · Day24**.
